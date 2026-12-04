@@ -140,18 +140,18 @@ Use a Linux terminal with Bash and core utilities. Create a disposable directory
 
 ## 🌐 My learning series
 
-- [🐍 Python](https://github.com/brunoraga/python-learning-course)
-- [💜 C#](https://github.com/brunoraga/csharp-learning-course)
-- [🦀 Rust](https://github.com/brunoraga/rust-learning-course)
-- [🗃️ SQL](https://github.com/brunoraga/sql-learning-course)
-- [🐘 PostgreSQL](https://github.com/brunoraga/postgresql-learning-course)
-- [🏭 Structured Text](https://github.com/brunoraga/structured-text-learning-course)
-- [🔌 C](https://github.com/brunoraga/c-learning-course)
-- [🧠 Algorithms & Data Structures](https://github.com/brunoraga/algorithms-and-data-structures-learning-course)
-- [⚙️ C++](https://github.com/brunoraga/cpp-learning-course)
+- [🐍 Python](https://github.com/brunobraga66/python-learning-course)
+- [💜 C#](https://github.com/brunobraga66/csharp-learning-course)
+- [🦀 Rust](https://github.com/brunobraga66/rust-learning-course)
+- [🗃️ SQL](https://github.com/brunobraga66/sql-learning-course)
+- [🐘 PostgreSQL](https://github.com/brunobraga66/postgresql-learning-course)
+- [🏭 Structured Text](https://github.com/brunobraga66/structured-text-learning-course)
+- [🔌 C](https://github.com/brunobraga66/c-learning-course)
+- [🧠 Algorithms & Data Structures](https://github.com/brunobraga66/algorithms-and-data-structures-learning-course)
+- [⚙️ C++](https://github.com/brunobraga66/cpp-learning-course)
 - 🐧 Linux & Bash — **You are here**
-- [🐳 Docker](https://github.com/brunoraga/docker-learning-course)
-- [🌿 Git & GitHub](https://github.com/brunoraga/git-learning-course)
+- [🐳 Docker](https://github.com/brunobraga66/docker-learning-course)
+- [🌿 Git & GitHub](https://github.com/brunobraga66/git-learning-course)
 
 ---
 
