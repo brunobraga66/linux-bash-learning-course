@@ -7,13 +7,17 @@
 ![Exercises](https://img.shields.io/badge/Exercises-100-FCC624?style=for-the-badge)
 ![Modules](https://img.shields.io/badge/Modules-13-475569?style=for-the-badge)
 
-[🗺️ Roadmap](#-course-roadmap) · [📂 Exercises](#-exercise-index)
+[📘 Workbook](./Linux_Bash_Practice_Workbook.pdf) · [🗺️ Roadmap](#-course-roadmap) · [📂 Exercises](#-exercise-index)
 
 </div>
 
 ## 👋 Why I built this
 
 I want to become a better developer through hands-on practice, connecting Linux & Bash to reliable development workflows and practical engineering. All industrial examples use fictional data.
+
+## 📘 Practice workbook
+
+[**Download the modern 100-exercise PDF workbook**](./Linux_Bash_Practice_Workbook.pdf) — 103 A4 pages in English, with a clickable module index, one exercise per page, hints and expected results where provided, space for tests and notes, 10 Full Projects, and a resource guide. Download the [repository ZIP](https://github.com/brunobraga66/linux-bash-learning-course/archive/refs/heads/main.zip) to study offline with the supplied sample inputs.
 
 ## 🗺️ Course roadmap
 
