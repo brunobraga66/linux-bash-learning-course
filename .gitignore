@@ -1,0 +1,11 @@
+.env
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+build/
+*.o
+*.exe
+__pycache__/
+.pytest_cache/
+.venv/
